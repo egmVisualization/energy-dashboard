@@ -6,7 +6,7 @@ export default defineConfig({
   devtools: {
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
-    base: '/energy-dashboard/',
   },
   plugins: [react()],
+  base: '/energy-dashboard/',
 })
